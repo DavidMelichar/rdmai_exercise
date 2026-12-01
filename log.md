@@ -2,6 +2,4 @@
 
 One line per session with the AI. The AI writes it, you correct it, then you commit.
 
-| Date | Who | Which AI | Question | Files changed | Check | Still open |
-|---|---|---|---|---|---|---|
-| <2026-11-27> | <your name> | <for example Copilot Chat, GPT-5> | <Q1, Q2 or Q3> | <analysis/answer.R, outputs/answer.csv> | <all PASS, or what fails> | <anything left> |
+| 2026-12-01 | David | ChatGPT | Q2 | analysis/answer.r, outputs/answer.csv, PROJECT.md, log.md | 9 PASS, 1 FAIL (log.md) | log.md checker still failing |
